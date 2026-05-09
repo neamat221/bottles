@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "brand": "Fresh Aqua",
+    "color": "Blue",
+    "capacity": "1L",
+    "price": 250,
+    "image": "https://i.ibb.co/0jqHpnp/water-bottle-1.png"
+  },
+  {
+    "id": 2,
+    "brand": "Hydro Max",
+    "color": "Black",
+    "capacity": "750ml",
+    "price": 300,
+    "image": "https://i.ibb.co/JRz6Pfz/water-bottle-2.png"
+  },
+  {
+    "id": 3,
+    "brand": "Cool Water",
+    "color": "Green",
+    "capacity": "500ml",
+    "price": 180,
+    "image": "https://i.ibb.co/4R2g7L0/water-bottle-3.png"
+  },
+  {
+    "id": 4,
+    "brand": "Pure Drop",
+    "color": "Red",
+    "capacity": "2L",
+    "price": 400,
+    "image": "https://i.ibb.co/y5k8K8h/water-bottle-4.png"
+  },
+  {
+    "id": 5,
+    "brand": "Aqua Life",
+    "color": "White",
+    "capacity": "1.5L",
+    "price": 350,
+    "image": "https://i.ibb.co/9v7Qw0M/water-bottle-5.png"
+  }
+]
